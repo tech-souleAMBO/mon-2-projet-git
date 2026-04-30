@@ -1,0 +1,63 @@
+body {
+
+font-family: Arial;
+
+background-color: #f2f2f2;
+
+text-align: center;
+
+}
+
+form {
+
+width: 300px;
+
+margin: auto;
+
+background: white;
+
+padding: 30px;
+
+border-radius: 7px;
+
+}
+
+input, select {
+
+width: 100%;
+
+padding: 8px;
+
+margin-top: 5px;
+
+}
+
+button {
+
+padding: 10px;
+
+width: 100%;
+
+background-color: green;
+
+color: white;
+
+border: none;
+
+}
+
+table {
+
+margin: auto;
+
+border-collapse: collapse;
+
+}
+
+td, th {
+
+padding: 10px;
+
+border: 1px solid black;
+
+}
